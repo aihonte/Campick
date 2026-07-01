@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="84dp"
+    android:viewportWidth="108"
+    android:viewportHeight="84">
+
+    <!-- 왼쪽 큰 삼각형 (흰색) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M46,0 L0,84 L92,84 Z"/>
+
+    <!-- 오른쪽 작은 삼각형 (흰색) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M82,18 L56,84 L108,84 Z"/>
+
+    <!-- 두 삼각형 사이 틈 (딥그린으로 컷아웃) -->
+    <path
+        android:fillColor="#1B5E20"
+        android:pathData="M78,26 L60,84 L84,84 Z"/>
+
+    <!-- 왼쪽 텐트 입구 컷아웃 (딥그린) -->
+    <path
+        android:fillColor="#1B5E20"
+        android:pathData="M46,84 L30,84 L46,58 Z"/>
+
+    <!-- 오른쪽 텐트 입구 컷아웃 (딥그린) -->
+    <path
+        android:fillColor="#1B5E20"
+        android:pathData="M82,84 L71,84 L82,65 Z"/>
+
+</vector>

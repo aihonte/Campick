@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 하단 네비게이션 아이콘/텍스트 색상: 선택 → 딥그린 / 미선택 → 회색 -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:color="#1B5E20" android:state_checked="true"/>
+    <item android:color="#BDBDBD"/>
+</selector>

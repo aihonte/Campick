@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ViewPager2 슬라이드 이미지 아이템 (match_parent로 ViewPager 크기에 맞춤) -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <ImageView
+        android:id="@+id/ivDetailImage"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        android:background="#E8F5E9"
+        android:contentDescription="캠핑장 슬라이드 이미지" />
+
+</FrameLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 필터/정렬 칩 테두리: 선택 → 딥그린 (배경과 동일, 시각적으로 무시) / 미선택 → 연한 회색 -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:color="#1B5E20" android:state_checked="true"/>
+    <item android:color="#DDDDDD"/>
+</selector>

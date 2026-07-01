@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 기본 시스템 컬러 -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- 주요 브랜드 컬러 - 딥그린 계열 -->
+    <color name="colorPrimary">#1B5E20</color>
+    <color name="colorPrimaryDark">#1B5E20</color>
+    <color name="colorPrimaryVariant">#2E7D32</color>
+
+    <!-- 보조 컬러 - 다크브라운 -->
+    <color name="colorSecondary">#3E2723</color>
+
+    <!-- 배경 및 표면 컬러 -->
+    <color name="colorBackground">#F5F5F0</color>
+    <color name="colorSurface">#FFFFFF</color>
+    <color name="colorCardBackground">#FFFFFF</color>
+
+    <!-- 텍스트 컬러 계층 -->
+    <color name="colorTextPrimary">#1A1A1A</color>
+    <color name="colorTextSecondary">#757575</color>
+    <color name="colorTextHint">#BDBDBD</color>
+
+    <!-- 칩(Chip) 컴포넌트 컬러 -->
+    <color name="colorChipBackground">#E8F5E9</color>
+    <color name="colorChipText">#1B5E20</color>
+    <color name="colorChipSelected">#1B5E20</color>
+    <color name="colorChipTextSelected">#FFFFFF</color>
+
+    <!-- 구분선 컬러 -->
+    <color name="colorDivider">#EEEEEE</color>
+
+    <!-- 즐겨찾기 아이콘 컬러 -->
+    <color name="colorFavoriteActive">#E53935</color>
+    <color name="colorFavoriteInactive">#BDBDBD</color>
+
+    <!-- 별점 표시 컬러 -->
+    <color name="colorRating">#FFA000</color>
+
+    <!-- 하단 네비게이션 바 배경 -->
+    <color name="colorBottomNav">#FFFFFF</color>
+
+    <!-- 반투명 오버레이 (이미지 위 텍스트 가독성 확보) -->
+    <color name="colorOverlay">#80000000</color>
+</resources>

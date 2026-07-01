@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Campick 로고 레이아웃: "Ca" + 텐트아이콘 + "pick" 조합 -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical">
+
+    <!-- "Ca" 텍스트 - 딥그린 -->
+    <TextView
+        android:id="@+id/tvLogoCa"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Ca"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:textColor="#1B5E20"
+        android:includeFontPadding="false" />
+
+    <!-- 텐트 아이콘 - 텍스트 높이에 맞춰 40dp, 비율 유지 52dp -->
+    <ImageView
+        android:id="@+id/ivLogoTent"
+        android:layout_width="52dp"
+        android:layout_height="40dp"
+        android:src="@drawable/ic_tent_logo"
+        android:scaleType="fitCenter"
+        android:contentDescription="텐트 아이콘" />
+
+    <!-- "pick" 텍스트 - 다크브라운 -->
+    <TextView
+        android:id="@+id/tvLogoPick"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="pick"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:textColor="#3E2723"
+        android:includeFontPadding="false" />
+
+</LinearLayout>

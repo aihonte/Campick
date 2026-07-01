@@ -1,0 +1,62 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- 기본 앱 테마: Material3 기반, ActionBar 미사용 -->
+    <style name="Base.Theme.Campick" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- 브랜드 주요 컬러: 딥그린 -->
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryVariant">@color/colorPrimaryVariant</item>
+        <!-- 보조 컬러: 다크브라운 -->
+        <item name="colorSecondary">@color/colorSecondary</item>
+        <!-- 앱 전체 배경색: 오프화이트 -->
+        <item name="android:windowBackground">@color/colorBackground</item>
+        <!-- 상태바 색상: 딥그린 -->
+        <item name="android:statusBarColor">@color/colorPrimary</item>
+        <!-- 기본 폰트: sans-serif 유지 -->
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+
+    <!-- 실제 적용 테마 (Base 상속) -->
+    <style name="Theme.Campick" parent="Base.Theme.Campick" />
+
+    <!-- ShapeableImageView: 상단 모서리만 16dp 라운드 (카드 이미지용) -->
+    <!--
+        cornerFamily는 "rounded" / "cut" 두 가지 enum만 허용한다.
+        "none"은 유효하지 않으므로, 하단 모서리 항목을 아예 제거한다.
+        cornerFamily를 명시하지 않으면 기본값 rounded + cornerSize 0dp → 직각 처리.
+    -->
+    <style name="ShapeAppearance.Campick.RoundedTop" parent="">
+        <item name="cornerFamilyTopLeft">rounded</item>
+        <item name="cornerFamilyTopRight">rounded</item>
+        <item name="cornerSizeTopLeft">16dp</item>
+        <item name="cornerSizeTopRight">16dp</item>
+        <!-- 하단은 cornerFamily/Size를 명시하지 않아 기본값(직각)으로 유지 -->
+        <item name="cornerSizeBottomLeft">0dp</item>
+        <item name="cornerSizeBottomRight">0dp</item>
+    </style>
+
+    <!-- 공통 칩 스타일: 단일 선택, 체크 아이콘 숨김 -->
+    <style name="Campick.Chip" parent="Widget.Material3.Chip.Filter">
+        <item name="chipBackgroundColor">@color/chip_background_color</item>
+        <item name="android:textColor">@color/chip_text_color</item>
+        <item name="chipStrokeColor">@color/chip_stroke_color</item>
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="checkedIconVisible">false</item>
+    </style>
+
+    <!-- 검색 결과 화면 필터/정렬 칩 스타일:
+         미선택 → 흰색 배경 + #DDDDDD 테두리 / 선택 → #1B5E20 배경 -->
+    <style name="FilterChip" parent="Widget.Material3.Chip.Filter">
+        <item name="chipBackgroundColor">@color/filter_chip_bg</item>
+        <item name="android:textColor">@color/filter_chip_text</item>
+        <item name="chipStrokeColor">@color/filter_chip_stroke</item>
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="checkedIconVisible">false</item>
+    </style>
+
+    <!-- 상세화면 전체화면 이미지 다이얼로그 테마 -->
+    <style name="Theme.Campick.FullscreenDialog" parent="android:Theme.Black.NoTitleBar.Fullscreen">
+        <item name="android:windowBackground">@android:color/black</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowIsFloating">false</item>
+    </style>
+</resources>

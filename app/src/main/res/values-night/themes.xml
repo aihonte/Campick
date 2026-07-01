@@ -1,0 +1,12 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- 다크모드 테마 (현재는 라이트 테마와 동일하게 유지) -->
+    <!-- TODO: 다크모드 디자인 확정 후 별도 컬러 적용 -->
+    <style name="Base.Theme.Campick" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryVariant">@color/colorPrimaryVariant</item>
+        <item name="colorSecondary">@color/colorSecondary</item>
+        <item name="android:windowBackground">@color/colorBackground</item>
+        <item name="android:statusBarColor">@color/colorPrimary</item>
+        <item name="android:fontFamily">sans-serif</item>
+    </style>
+</resources>

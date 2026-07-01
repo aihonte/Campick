@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 간격 단계별 크기 -->
+    <dimen name="spacing_xs">4dp</dimen>
+    <dimen name="spacing_sm">8dp</dimen>
+    <dimen name="spacing_md">16dp</dimen>
+    <dimen name="spacing_lg">24dp</dimen>
+    <dimen name="spacing_xl">32dp</dimen>
+
+    <!-- 카드 모서리 반경 -->
+    <dimen name="card_corner_radius">16dp</dimen>
+
+    <!-- 칩(Chip) 모서리 반경 (완전한 원형에 가깝게) -->
+    <dimen name="chip_corner_radius">20dp</dimen>
+
+    <!-- 하단 네비게이션 바 높이 -->
+    <dimen name="bottom_nav_height">64dp</dimen>
+
+    <!-- 카드 그림자 깊이 -->
+    <dimen name="card_elevation">4dp</dimen>
+
+    <!-- 이미지 모서리 반경 -->
+    <dimen name="image_corner_radius">12dp</dimen>
+</resources>

@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <!--
+        흰색 배경 레이어: 딥그린 로고/텍스트 (초기 상태)
+        layoutDark가 페이드인되면서 이 레이어가 가려짐
+    -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <!-- 로고 가로 배치: Ca + 텐트 아이콘 + pick -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <!-- "Ca" - 딥그린, 40sp, bold -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Ca"
+                    android:textSize="40sp"
+                    android:textStyle="bold"
+                    android:textColor="#1B5E20"
+                    android:includeFontPadding="false" />
+
+                <!-- 텐트 아이콘 - 딥그린 버전 -->
+                <ImageView
+                    android:layout_width="62dp"
+                    android:layout_height="48dp"
+                    android:src="@drawable/ic_tent_logo_green"
+                    android:scaleType="fitCenter"
+                    android:contentDescription="텐트 아이콘" />
+
+                <!-- "pick" - 딥그린, 40sp, bold -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="pick"
+                    android:textSize="40sp"
+                    android:textStyle="bold"
+                    android:textColor="#1B5E20"
+                    android:includeFontPadding="false" />
+
+            </LinearLayout>
+
+            <!-- 슬로건: 딥그린 70% 투명도, 14sp -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="나만의 캠핑 스팟을 찾아보세요"
+                android:textSize="14sp"
+                android:textColor="#1B5E20"
+                android:alpha="0.7" />
+
+        </LinearLayout>
+
+        <!-- 하단 로딩 인디케이터 (딥그린, 원형 소형) -->
+        <ProgressBar
+            android:id="@+id/progressBarLight"
+            style="@style/Widget.AppCompat.ProgressBar"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:indeterminateTint="#1B5E20"
+            android:layout_marginBottom="56dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <!--
+        딥그린 배경 레이어: 흰색 로고/텍스트
+        alpha=0에서 시작해 800ms 페이드인 → 최종 화면 상태
+    -->
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/layoutDark"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#1B5E20"
+        android:alpha="0">
+
+        <!--
+            로고 + 슬로건 묶음 레이아웃
+            (기존 layoutLogo 유지)
+        -->
+        <LinearLayout
+            android:id="@+id/layoutLogo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <!-- 로고 가로 배치: Ca + 텐트 아이콘 + pick -->
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <!-- "Ca" - 흰색, 40sp, bold -->
+                <TextView
+                    android:id="@+id/tvLogoCa"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Ca"
+                    android:textSize="40sp"
+                    android:textStyle="bold"
+                    android:textColor="#FFFFFF"
+                    android:includeFontPadding="false" />
+
+                <!-- 텐트 아이콘 - 흰색 틴트 적용 (40sp 텍스트 높이 기준 비율 유지) -->
+                <ImageView
+                    android:id="@+id/ivLogoTent"
+                    android:layout_width="62dp"
+                    android:layout_height="48dp"
+                    android:src="@drawable/ic_tent_logo_white"
+                    android:scaleType="fitCenter"
+                    android:contentDescription="텐트 아이콘" />
+
+                <!-- "pick" - 흰색, 40sp, bold -->
+                <TextView
+                    android:id="@+id/tvLogoPick"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="pick"
+                    android:textSize="40sp"
+                    android:textStyle="bold"
+                    android:textColor="#FFFFFF"
+                    android:includeFontPadding="false" />
+
+            </LinearLayout>
+
+            <!-- 슬로건: 흰색 70% 투명도, 14sp -->
+            <TextView
+                android:id="@+id/tvSlogan"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="나만의 캠핑 스팟을 찾아보세요"
+                android:textSize="14sp"
+                android:textColor="#FFFFFF"
+                android:alpha="0.7" />
+
+        </LinearLayout>
+
+        <!-- 하단 로딩 인디케이터 (흰색, 원형 소형) -->
+        <ProgressBar
+            android:id="@+id/progressBar"
+            style="@style/Widget.AppCompat.ProgressBar"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:indeterminateTint="#FFFFFF"
+            android:layout_marginBottom="56dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</FrameLayout>

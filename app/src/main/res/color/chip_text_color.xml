@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 칩 텍스트 색상: 선택 → 흰색 / 미선택 → 딥그린 -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:color="#FFFFFF" android:state_checked="true"/>
+    <item android:color="#1B5E20"/>
+</selector>
